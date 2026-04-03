@@ -1,0 +1,242 @@
+/* --------------------------------------------------
+   CSS Variables (Theme Colours)
+-------------------------------------------------- */
+
+
+
+
+.navbar {
+  font-family: "bc-ludva", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25pt;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 90px;
+  /* adjust navbar height */
+  background: black;
+  z-index: 9999;
+  /* keeps navbar above everything */
+
+}
+
+.navbar-brand {
+  font-family: "bc-ludva", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50pt;
+}
+
+/*  gradient */
+.rainbow-text {
+  font-weight: 800;
+  /* Thicker text */
+  background: linear-gradient(90deg, #232623, #5C7351, #46593E, #A69972, #594336);
+  background-size: 400%;
+  background-clip: text;
+  color: transparent !important;
+  animation: rainbowShift 15s infinite linear;
+}
+
+@keyframes rainbowShift {
+  0% {
+    background-position: 0%;
+  }
+
+  100% {
+    background-position: 400%;
+  }
+}
+
+
+:root {
+  --bg: #A69972;
+  --card: hwb(159 0% 0% / 0.08);
+  --text: #000000;
+  --muted: #232623;
+  --border: rgba(6, 0, 0, 0.14);
+}
+
+/* --------------------------------------------------
+   Global Reset
+-------------------------------------------------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 !important;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  text-align: center;
+  position: relative;
+  height: 100%;
+}
+
+/* --------------------------------------------------
+   Layout Container
+-------------------------------------------------- */
+.container {
+  width: min(980px, 92vw);
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------
+   Header
+-------------------------------------------------- */
+.brand {
+  margin: 20px 0 4px;
+}
+
+.muted {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+/* --------------------------------------------------
+   Card Section
+-------------------------------------------------- */
+.card {
+  font-family: "bc-ludva", sans-serif;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 0px;
+  padding: 0px;
+}
+
+
+/* --------------------------------------------------
+   Typography
+-------------------------------------------------- */
+.lead {
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 65ch;
+}
+
+.description {
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* --------------------------------------------------
+   Images
+-------------------------------------------------- */
+.hero-image {
+  width: 100%;
+  object-fit: cover;
+  margin: 1px 0;
+  will-change: transform, opacity;
+}
+
+.forthelovemenu {
+  width: 100%;
+  margin: auto;
+  will-change: transform, opacity;
+  margin-top: 50px;
+}
+
+
+/* --------------------------------------------------
+   Footer
+-------------------------------------------------- */
+.footer {
+  margin: 28px 0 40px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+
+/* --------------------------------------------------
+   Example 1 – Fade + Slide (CSS + JS)
+   NOTE (worksheet): Comment out this entire block
+   before running Examples 2–4 to avoid transform conflicts.
+-------------------------------------------------- */
+/*
+.hero-image,
+.description {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+*/
+.swiper {
+  padding: 50px;
+  transform-style: preserve-3d;
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 64pt;
+  height: 64pt;
+}
+
+.swiper-slide img {
+  margin: auto;
+  display: block;
+  width: 75%;
+  height: 75%;
+}
+
+.displayblock {
+  display: block;
+  font-size: 30pt;
+  width: 50%;
+  height: auto;
+  background-color: #262524;
+  color: rgb(255, 255, 255);
+  border: 50px solid #46593E;
+  margin: 10px auto;
+  line-height: 40pt;
+  text-align: center;
+}
+
+
+
+.h1{
+  padding-top: 10px;
+  text-align: center;
+  font-size: 60px;
+
+
+}
+
+ .input {
+  text-align: center;
+  font-family: "bc-ludva", sans-serif;
+  font-weight: 400;
+  font-style: bold;
+  font-size: 25pt;
+  width: 70%;
+  margin-left: 12%;
+  padding: 16px 16px;
+  border-radius: 10px;
+  border-color:
+    black;
+  margin-bottom: 25px;
+
+  
+}
+
+.textarea{
+  width:50%;
+  margin-left: 12%;
+  padding: 16px 16px;
+  border-radius: 10px;
+  border-color: black;
+  margin-bottom: 25px;
+  
+
+}
+
